@@ -1,7 +1,9 @@
 export default function Impressum() {
   return (
     <div className="w-full max-w-3xl mx-auto flex flex-col items-center gap-6 text-center px-4 py-24">
-      <h1 className="text-xl sm:text-2xl text-gray-800 font-bold">Impressum</h1>
+      <h1 className="text-xl sm:text-2xl text-gray-800 font-bold">
+        Impressum -Beispiel-
+      </h1>
 
       <div className="text-gray-700 text-left space-y-6">
         <section>
@@ -14,7 +16,7 @@ export default function Impressum() {
                 textAlign: "left",
               }}
             >
-              muabllaW neiviV
+              Name emaN
             </span>
             <br />
             <span
@@ -27,9 +29,9 @@ export default function Impressum() {
               Adresse
             </span>
             <br />
-            XXXXX Hamburg
+            Straße Hausnummer
             <br />
-            Deutschland
+            Land
           </p>
         </section>
 
@@ -44,7 +46,7 @@ export default function Impressum() {
                 textAlign: "left",
               }}
             >
-              moc.liamg@muabwneiviv
+              moc.liamg@xxxx
             </span>
           </p>
         </section>
@@ -61,7 +63,7 @@ export default function Impressum() {
                 textAlign: "left",
               }}
             >
-              muabllaW neiviV
+              emaN
             </span>
             <br />
             Adresse wie oben

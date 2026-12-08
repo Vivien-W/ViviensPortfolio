@@ -117,7 +117,7 @@ Der Fokus lag auf einer intuitiven Navigation, einer klar strukturierten Darstel
             description="Interaktive Wetter-App, die aktuelle Wetterdaten für jeden Standort über die Open-Meteo API abruft. Die App zeigt übersichtlich Temperatur, Windgeschwindigkeit und Luftfeuchtigkeit an. Besonderes Augenmerk lag auf einem cleanen, modernen UI und einer vollständig responsiven Gestaltung für Desktop- und Mobilgeräte. Das Projekt demonstriert den Umgang mit API-Integration, State-Management und dynamischem Rendering in React."
             tech={["React", "Node.js", "Javascript", "CSS3", "API"]}
             link="https://github.com/Vivien-W/Wetter-App"
-            liveDemo="https://vivien-w.github.io/Raketenspiel/"
+            liveDemo="https://vivien-w.github.io/Wetter-App/"
           />
 
           {/* Sales Dashboard */}
