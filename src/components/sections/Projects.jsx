@@ -260,7 +260,7 @@ const ProjectCard = ({ media, title, description, tech, link, liveDemo }) => (
   transition-all duration-300
 "
         >
-          Eine Runde spielen →
+          Live Demo →
         </a>
       )}
     </div>
