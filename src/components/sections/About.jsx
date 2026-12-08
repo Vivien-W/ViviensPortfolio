@@ -72,15 +72,18 @@ export const About = () => {
               {/* Text */}
               <p className="text-gray-600">
                 Moin, ich bin{" "}
-                <span className="font-semibold">Vivien Wallbaum</span>,
-                Absolventin im Bereich Informationsmanagement mit Schwerpunkt IT
-                und Usability. Ich verbinde organisatorische Erfahrung aus dem
-                Kulturbereich mit einem fundierten Verständnis für digitale
-                Prozesse und Informationssysteme. Dabei liegt mein Fokus auf der
-                strukturierten Analyse von Anforderungen, der verständlichen
-                Aufbereitung komplexer Inhalte sowie der Entwicklung
-                praktikabler, nutzerorientierter Lösungen im organisatorischen
-                und digitalen Kontext.{" "}
+                <span className="font-semibold">Vivien Wallbaum</span>. Ich
+                interessiere mich dafür, wie Menschen, Informationen und
+                Technologien sinnvoll zusammengebracht werden können. Als
+                Absolventin des Informationsmanagements und mit Berufserfahrung
+                in Kultur und Office Management bewege ich mich an der
+                Schnittstelle zwischen Organisation, Verwaltung und IT. Ich
+                beschäftige mich gern mit digitalen Werkzeugen, entwickle eigene
+                kleine Anwendungen und probiere aus, wie sich Prozesse durch
+                technische Lösungen vereinfachen und verbessern lassen. Dabei
+                sind mir eine strukturierte Herangehensweise, verständliche
+                Kommunikation und eine nutzerorientierte Gestaltung besonders
+                wichtig.{" "}
               </p>
             </div>
 
@@ -109,16 +112,18 @@ export const About = () => {
 
             <p className="mb-6">
               Nach meinem Studium war ich mehrere Jahre im Kulturbereich tätig
-              und habe dort Abläufe organisiert, strukturiert und
-              weiterentwickelt. In dieser Zeit wurde mir zunehmend bewusst, wie
-              wichtig gut funktionierende digitale Systeme für effiziente
-              Prozesse sind. Daher habe ich meine technischen Kenntnisse gezielt
-              ausgebaut und mich intensiv mit Webentwicklung und
-              datenbankgestützten Anwendungen beschäftigt. Heute verbinde ich
-              meine Erfahrung aus der Praxis mit technischem Verständnis und
-              kann Anforderungen strukturiert erfassen, verständlich aufbereiten
-              und sowohl aus fachlicher als auch aus technischer Perspektive
-              betrachten.
+              und habe dort den operativen Betrieb, Veranstaltungen und
+              organisatorische Abläufe koordiniert und weiterentwickelt.
+              Anschließend konnte ich meine Erfahrungen im Office Management um
+              kaufmännische und administrative Aufgaben sowie die Optimierung
+              digitaler Prozesse erweitern. Parallel dazu habe ich mich privat
+              weiter mit Webentwicklung, datenbankgestützten Anwendungen und
+              digitalen Technologien beschäftigt und eigene kleine Projekte mit
+              KI-Unterstützung umgesetzt. Heute verbinde ich praktische
+              Organisationserfahrung mit technischem Verständnis und der
+              Fähigkeit, Anforderungen sowohl aus fachlicher als auch aus
+              technischer Perspektive zu betrachten und in praktikable Lösungen
+              zu übersetzen.
             </p>
           </div>
         </div>
@@ -133,33 +138,37 @@ export const About = () => {
             <p className="mb-8">
               Ich arbeite{" "}
               <span className="bg-pink-100/60 px-1 rounded">
-                strukturiert, zuverlässig
+                strukturiert, eigenständig
               </span>{" "}
               und behalte auch in komplexeren organisatorischen und digitalen
               Abläufen den Überblick. Durch meine
               <span className="bg-pink-100/60 px-1 rounded">
-                Erfahrung in Koordination, Projektunterstützung und
-                administrativen Prozessen
+                Erfahrung in der Koordination von Arbeitsabläufen, der
+                Zusammenarbeit mit unterschiedlichen Ansprechpartnern und der
+                Organisation administrativer Prozesse
               </span>{" "}
-              finde ich mich schnell in neue Strukturen und Systeme ein.
+              kann ich mich schnell in neue Strukturen und Aufgabenbereiche
+              einarbeiten.
             </p>
             <p className="mb-8">
               Besonders interessieren mich die Zusammenhänge zwischen
               Informationen, Daten, Prozessen und digitalen Anwendungen. Dabei
               ist es mir wichtig,{" "}
               <span className="bg-pink-100/60 px-1 rounded">
-                Anforderungen verständlich zu erfassen, sinnvoll zu
-                strukturieren und in praktikable Lösungen zu überführen.
+                Anforderungen verständlich zu erfassen, Informationen sinnvoll
+                zu strukturieren und Prozesse kontinuierlich zu verbessern.
               </span>{" "}
             </p>
             <p className="mb-20">
               Großen Wert lege ich auf{" "}
               <span className="bg-pink-100/60 px-1 rounded">
-                Verständlichkeit, Nutzerfreundlichkeit und barrierearme
-                Gestaltung.
+                Verständlichkeit, Nutzerfreundlichkeit und eine klare
+                Kommunikation.
               </span>{" "}
-              Diese Aspekte fließen für mich selbstverständlich sowohl in
-              organisatorische Abläufe als auch in digitale Anwendungen ein.
+              Ob in der Zusammenarbeit mit Kolleg:innen, im Kontakt mit externen
+              Dienstleistern oder bei der Gestaltung digitaler Anwendungen: Mein
+              Anspruch ist es, Lösungen zu schaffen, die im Alltag funktionieren
+              und den Menschen die Arbeit erleichtern.
             </p>
 
             {/* Skill Grid */}
@@ -500,23 +509,24 @@ export const About = () => {
 
             <p className="mb-6">
               Ich möchte meine organisatorischen Fähigkeiten, mein digitales
-              Verständnis und meine strukturierte Arbeitsweise in einem Umfeld
-              einbringen, in dem Prozesse, Kommunikation und digitale
-              Anwendungen zusammenkommen – insbesondere im Hochschul-,
-              Verwaltungs- oder organisationsnahen Kontext.
+              Verständnis und meine strukturierte Arbeitsweise in einem
+              vielseitigen Tätigkeitsumfeld einbringen. Besonders interessieren
+              mich Aufgaben, bei denen administrative Prozesse, Kommunikation
+              und digitale Anwendungen ineinandergreifen.
             </p>
             <p className="mb-6">
-              Besonders interessieren mich Tätigkeiten an der Schnittstelle
-              zwischen fachlichen Anforderungen, organisatorischen Abläufen und
-              digitalen Lösungen. Dabei reizt mich vor allem die Möglichkeit,
-              Prozesse aktiv mitzugestalten, unterschiedliche Perspektiven
-              zusammenzubringen und komplexe Themen strukturiert aufzubereiten.
+              Dabei reizt mich die Möglichkeit, Verantwortung zu übernehmen,
+              Abläufe aktiv mitzugestalten und durch eigene Ideen und digitale
+              Lösungen zu einer effizienten und gut organisierten Zusammenarbeit
+              beizutragen. Ich arbeite mich gern in neue Themengebiete ein und
+              schätze Aufgaben, die sowohl organisatorisches Geschick als auch
+              Eigeninitiative und praktische Problemlösung erfordern.
             </p>
 
             <p className="mb-6">
-              Aktuell suche ich eine neue berufliche Herausforderung in Teilzeit
-              oder Vollzeit, in der ich meine Kenntnisse einbringen und
-              weiterentwickeln kann.
+              Aktuell suche ich eine neue berufliche Herausforderung in
+              Teilzeit, in der ich meine bisherigen Erfahrungen einbringen, neue
+              Kompetenzen entwickeln und mich langfristig weiterentwickeln kann.
             </p>
           </div>
         </div>

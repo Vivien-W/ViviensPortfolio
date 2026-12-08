@@ -80,7 +80,7 @@ Der Fokus lag auf einer klaren Struktur der Anwendung, einer nachvollziehbaren D
               />
             }
             title="Portfolio-Website"
-            description="Individuell gestaltete Portfolio-Website, die modernste Webtechniken kombiniert, um eine ansprechende Benutzererfahrung zu bieten. Die Seite enthält eine Three.js-Animation und dynamische Hintergrundeffekte, einen Loading Screen sowie Scroll-Effekte, die das Design interaktiv und lebendig machen. Besonderer Fokus liegt auf responsiver Umsetzung, flüssiger Performance und einem intuitiven, visuellen Storytelling, das Projekte und Fähigkeiten übersichtlich präsentiert. Das Projekt demonstriert den professionellen Einsatz von Frontend-Frameworks, Animationen und komponentenbasiertem Design."
+            description="Individuell gestaltete Portfolio-Website, die moderne Webtechniken kombiniert, um eine ansprechende Benutzererfahrung zu bieten. Die Seite enthält eine Three.js-Animation und dynamische Hintergrundeffekte, einen Loading Screen sowie Scroll-Effekte, die das Design interaktiv und lebendig machen. Besonderer Fokus liegt auf responsiver Umsetzung, flüssiger Performance und einem intuitiven, visuellen Storytelling, das Projekte und Fähigkeiten übersichtlich präsentiert. Das Projekt demonstriert den professionellen Einsatz von Frontend-Frameworks, Animationen und komponentenbasiertem Design."
             tech={["React", "Node.js", "Javascript", "TailwindCSS", "Three.js"]}
             link="https://github.com/Vivien-W/ViviensPortfolio"
           />
@@ -101,6 +101,7 @@ Die Anwendung ermöglicht es, Titel zu suchen, zu verwalten und individuell zu m
 Der Fokus lag auf einer intuitiven Navigation, einer klar strukturierten Darstellung von Informationen sowie einer nutzerfreundlichen und responsiven Gestaltung. Ziel war es, Inhalte einfach zugänglich zu machen und eine übersichtliche Nutzung über verschiedene Endgeräte hinweg zu ermöglichen."
             tech={["React", "CSS3", "Node.js", "React Router DOM", "API"]}
             link="https://github.com/Vivien-W/Buecher-App"
+            liveDemo="https://vivien-w.github.io/Buecher-App/"
           />
 
           {/* Wetter-App */}
@@ -116,6 +117,7 @@ Der Fokus lag auf einer intuitiven Navigation, einer klar strukturierten Darstel
             description="Interaktive Wetter-App, die aktuelle Wetterdaten für jeden Standort über die Open-Meteo API abruft. Die App zeigt übersichtlich Temperatur, Windgeschwindigkeit und Luftfeuchtigkeit an. Besonderes Augenmerk lag auf einem cleanen, modernen UI und einer vollständig responsiven Gestaltung für Desktop- und Mobilgeräte. Das Projekt demonstriert den Umgang mit API-Integration, State-Management und dynamischem Rendering in React."
             tech={["React", "Node.js", "Javascript", "CSS3", "API"]}
             link="https://github.com/Vivien-W/Wetter-App"
+            liveDemo="https://vivien-w.github.io/Raketenspiel/"
           />
 
           {/* Sales Dashboard */}

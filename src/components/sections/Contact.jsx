@@ -48,9 +48,12 @@ export const Contact = () => {
           {/* Textabschnitt */}
           <div className="text-white/90 text-sm sm:text-base leading-relaxed space-y-6 mb-10">
             <p>
-              Ich interessiere mich für Tätigkeiten an der Schnittstelle von
-              Organisation, Kommunikation und digitalen Prozessen – insbesondere
-              im Hochschul-, Verwaltungs- oder organisationsnahen Umfeld.
+              Ich interessiere mich für vielseitige Aufgaben an der
+              Schnittstelle von Organisation, Verwaltung und digitalen
+              Technologien. Besonders reizt mich die Möglichkeit,
+              organisatorische Abläufe aktiv mitzugestalten, Prozesse zu
+              verbessern und digitale Lösungen sinnvoll in den Arbeitsalltag zu
+              integrieren.
             </p>
 
             <div className="space-y-3">
@@ -61,39 +64,46 @@ export const Contact = () => {
                 <li className="flex gap-2">
                   <span className="text-pink-100">•</span>
                   <span>
-                    <strong className="text-white">Analyse & Struktur:</strong>{" "}
-                    Ich erfasse fachliche Anforderungen, strukturiere sie und
-                    übersetze sie in umsetzbare Konzepte.
+                    <strong className="text-white">
+                      Organisation & Koordination:
+                    </strong>{" "}
+                    Mehrjährige Erfahrung in der Organisation operativer
+                    Abläufe, der Veranstaltungsplanung und der Zusammenarbeit
+                    mit unterschiedlichen Ansprechpartnern.
                   </span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-pink-100">•</span>
                   <span>
                     <strong className="text-white">
-                      Schnittstellenkompetenz:
+                      Prozessverständnis & Digitalisierung
                     </strong>{" "}
-                    Ich verstehe sowohl fachliche als auch technische
-                    Perspektiven und unterstütze die Abstimmung zwischen beiden
+                    Ich analysiere Anforderungen, erkenne Optimierungspotenziale
+                    und entwickle praktikable Lösungen. Dabei verbinde ich mein
+                    Verständnis für organisatorische Abläufe und digitale
+                    Systeme mit Kenntnissen in der Webentwicklung sowie der
+                    Umsetzung eigener KI-gestützter Projekte.
                   </span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-pink-100">•</span>
                   <span>
                     <strong className="text-white">
-                      Organisations- & Digitalisierungskompetenz:
+                      Kommunikation & Schnittstellenmanagement::
                     </strong>{" "}
-                    Ich verbinde praktische Organisationserfahrung mit digitalem
-                    Verständnis und interessiere mich für die Weiterentwicklung
-                    strukturierter und nutzerorientierter Prozesse.
+                    Ich verbinde unterschiedliche Perspektiven, bereite
+                    Informationen verständlich auf und unterstütze eine
+                    reibungslose Zusammenarbeit.
                   </span>
                 </li>
               </ul>
             </div>
 
             <p>
-              Aktuell suche ich eine neue Position in Teilzeit oder Vollzeit, in
-              der ich meine organisatorischen, analytischen und digitalen
-              Fähigkeiten einbringen und weiterentwickeln kann.
+              Aktuell suche ich eine neue berufliche Herausforderung in Teilzeit
+              , in der ich meine organisatorischen und digitalen Kompetenzen
+              einbringen, Verantwortung übernehmen und mich fachlich
+              weiterentwickeln kann.
             </p>
           </div>
 
