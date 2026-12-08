@@ -4180,7 +4180,7 @@ Das Projekt zeigt auf spielerische Weise mein Verständnis für dynamische Proze
   hover:-translate-y-0.5\r
   active:scale-95\r
   transition-all duration-300\r
-`,children:"Eine Runde spielen →"})})]}),fB="/ViviensPortfolio/assets/Kontakt-Bs578_Su.png",hB=()=>X.jsxs("section",{id:"kontakt",className:`\r
+`,children:"Live Demo →"})})]}),fB="/ViviensPortfolio/assets/Kontakt-Bs578_Su.png",hB=()=>X.jsxs("section",{id:"kontakt",className:`\r
         relative min-h-screen flex items-center justify-center \r
         bg-gradient-to-b from-cyan-600 to-cyan-900\r
         px-4 md:px-8 py-20\r
